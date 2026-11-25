@@ -1,5 +1,4 @@
-/// Stack implemented with an Immutable singly linked list. Cannot be shared in threads.
-
+/// Stack implemented with an Immutable singly linked list. Thread unsafe.
 
 use std::fmt::{Debug, Formatter};
 
